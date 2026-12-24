@@ -135,6 +135,7 @@
   box-shadow: 0 8px 28px rgba(0,0,0,0.12);
   transition: box-shadow 0.4s ease;
 }
+.educator-card .educator-portrait-mahaveer { padding-top: 12px; }
 .educator-card:hover img {
   box-shadow: 0 16px 40px rgba(0,0,0,0.18);
 }

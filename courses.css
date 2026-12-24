@@ -66,6 +66,7 @@
   overflow: hidden;
 }
 .cp-card:hover { transform: translateY(-6px); box-shadow: 0 14px 40px rgba(79,70,229,0.14); }
+a.cp-card:focus-visible { outline: 3px solid #4f46e5; outline-offset: 4px; }
 
 .cp-card-header {
   padding: 28px 24px 20px;
@@ -93,6 +94,20 @@
 .cp-desc { padding: 0 24px; }
 .cp-desc p { font-size: 0.88rem; color: #6b7280; line-height: 1.78; margin-bottom: 10px; }
 .cp-desc p:first-child { margin-top: 18px; }
+.cp-desc p:last-child { text-align: center; }
+.cp-desc .btn {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 8px;
+  text-align: center;
+  text-align-last: center;
+  text-justify: none;
+  word-spacing: normal;
+  letter-spacing: normal;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
 .cp-meta {
   list-style: none; margin-top: auto; padding: 18px 24px 24px;
   display: flex; flex-direction: column; gap: 8px;
@@ -148,6 +163,7 @@
   .cp-card-header { padding: 22px 20px 16px; }
   .cp-card-header h3 { font-size: 0.97rem; }
   .cp-desc { padding: 0 20px; }
+  .cp-desc .btn { font-size: 0.82rem; }
   .cp-meta { padding: 16px 20px 20px; }
   .updates-body { flex-direction: column; gap: 28px; }
   .updates-image { flex: none; width: 100%; }
