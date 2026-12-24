@@ -5,6 +5,32 @@ document.addEventListener('DOMContentLoaded', function () {
   var navbar = document.getElementById('navbar');
   var backToTop = document.getElementById('backToTop');
 
+  // Keep only one FAQ open in each accordion.
+  document.querySelectorAll('.cat-accordion').forEach(function (accordion) {
+    var items = accordion.querySelectorAll('details');
+
+    function closeOtherItems(activeItem) {
+      items.forEach(function (item) {
+        if (item !== activeItem) item.open = false;
+      });
+    }
+
+    closeOtherItems(accordion.querySelector('details[open]'));
+
+    items.forEach(function (item) {
+      item.querySelector('summary').addEventListener('click', function (event) {
+        event.preventDefault();
+        var shouldOpen = !item.open;
+        closeOtherItems(item);
+        item.open = shouldOpen;
+      });
+
+      item.addEventListener('toggle', function () {
+        if (item.open) closeOtherItems(item);
+      });
+    });
+  });
+
   function closeMenu() {
     links.classList.remove('open');
     toggle.classList.remove('open');
