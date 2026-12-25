@@ -65,7 +65,7 @@
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   overflow: hidden;
 }
-.cp-card:hover { transform: translateY(-6px); box-shadow: 0 14px 40px rgba(79,70,229,0.14); }
+.cp-card:hover { box-shadow: 0 14px 40px rgba(79,70,229,0.14); }
 a.cp-card:focus-visible { outline: 3px solid #4f46e5; outline-offset: 4px; }
 
 .cp-card-header {
@@ -91,10 +91,15 @@ a.cp-card:focus-visible { outline: 3px solid #4f46e5; outline-offset: 4px; }
   font-size: 1.05rem; font-weight: 700; color: #1e1b4b;
   line-height: 1.4;
 }
-.cp-desc { padding: 0 24px; }
+.cp-desc {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 0 24px;
+}
 .cp-desc p { font-size: 0.88rem; color: #6b7280; line-height: 1.78; margin-bottom: 10px; }
 .cp-desc p:first-child { margin-top: 18px; }
-.cp-desc p:last-child { text-align: center; }
+.cp-desc p:last-child { margin-top: auto; text-align: center; }
 .cp-desc .btn {
   display: block;
   width: 100%;
